@@ -123,11 +123,65 @@ export const projects: {
   {
     id: "stylus-cast",
     title: "Stylus-Cast",
-    tech: ["C++", "Kotlin", "CMake", "Android", "macOS"],
-    description: "I turned a Samsung phone and its S-Pen into a wireless drawing tablet for my Mac, with pressure, tilt, the eraser and even the barrel button. A Kotlin app captures every pen sample and fires it off in 16-byte UDP packets over the phone's own 5 GHz hotspot, so it works with no router and no internet. The hard part, and the part I loved figuring out, was that Wi-Fi delivers packets unevenly, which makes strokes look jagged. My C++ server replays them at the pen's original timing behind a small delay that adapts between 6 and 45 ms, and fills any gaps with a curve so the lines stay smooth.",
+    tech: ["C++", "Kotlin", "CMake", "Android", "macOS", "Windows"],
+    description: "I turned a Samsung phone and its S-Pen into a drawing tablet for my Mac and Windows PC, with pressure, tilt, the eraser and even the barrel button. A Kotlin app captures every pen sample and sends it over USB, or wirelessly in 16-byte UDP packets over the phone's own 5 GHz hotspot, so it works with no router and no internet. The hard part, and the part I loved figuring out, was that Wi-Fi delivers packets unevenly, which makes strokes look jagged. My C++ server replays them at the pen's original timing behind a small delay that adapts between 6 and 45 ms, and fills any gaps with a curve so the lines stay smooth.",
     github: "https://github.com/juderozario08/stylus-cast",
     accent: "purple",
     image: "/assets/images/projects/stylus-cast.jpg"
+  },
+  {
+    id: "screen-ink",
+    title: "screen-ink",
+    tech: ["C++", "OpenGL", "SDL3", "CMake", "Windows", "macOS", "Linux"],
+    description: "I wanted to draw right on top of my screen, so I built screen-ink, a C++20 annotation and zoom tool that runs on Windows, macOS and Linux. It puts a transparent overlay on every monitor, and pen strokes are smoothed with Catmull-Rom splines and drawn as OpenGL ribbons, with a highlighter, arrows, shapes, undo and redo, and screenshots. Press Escape and the drawings stay up while your clicks pass through to the apps underneath. You can also zoom up to 16x around the cursor, and since strokes are stored in normalized coordinates, anything you draw while zoomed stays pinned to the right spot. My favourite detail is the tiny background daemon that waits on the OS's own hotkey APIs, so it uses no CPU until you press the shortcut.",
+    github: "https://github.com/juderozario08/screen-ink",
+    accent: "cyan",
+    image: "/assets/images/projects/screen-ink.jpg"
+  }
+];
+
+/** Smaller and earlier projects, shown as compact cards under the main ones. */
+export const moreProjects: {
+  id: string;
+  title: string;
+  tech: string[];
+  description: string;
+  github: string;
+}[] = [
+  {
+    id: "drop-queue",
+    title: "DropQueue",
+    tech: ["Ruby on Rails", "PostgreSQL"],
+    description: "A flash-sale reservation engine I've started building in Rails 8, to stop overselling when lots of people try to buy the same item at once. So far it has the schema and models, plus reserve and checkout services that lock the product's row in PostgreSQL so two buyers can never grab the last unit. Next up are 5-minute holds run by background jobs and live queue updates over WebSockets.",
+    github: "https://github.com/juderozario08/drop_queue"
+  },
+  {
+    id: "scheduler",
+    title: "Scheduler",
+    tech: ["Python", "Tesseract", "Google Calendar"],
+    description: "A Python script that reads my work schedule from screenshots with Tesseract OCR, pulls out each shift's date, times and role, and adds them straight to my Google Calendar through the Calendar API.",
+    github: "https://github.com/juderozario08/Scheduler"
+  },
+  {
+    id: "jsonparser",
+    title: "JSON Parser",
+    tech: ["Go"],
+    description: "I wrote a JSON parser and encoder from scratch in Go to learn how parsers really work. It's split into a tokenizer, a recursive parser and an encoder that turns Go data back into JSON, and each part has its own tests.",
+    github: "https://github.com/juderozario08/jsonparser"
+  },
+  {
+    id: "truthtablesimulator",
+    title: "Truth Table Simulator",
+    tech: ["Go"],
+    description: "Built in Go for my CPS213 course, it generates full truth tables for Boolean functions in sum-of-products or product-of-sums form, and checks whether two functions are logically equivalent. It has its own tokenizer and parser, with unit tests for each piece.",
+    github: "https://github.com/juderozario08/TruthTableSimulator"
+  },
+  {
+    id: "demonslayer",
+    title: "Demon Slayer Battle Game",
+    tech: ["Java"],
+    description: "My high school game, and one of the first things I ever built! It's a Java Swing battle game where you pick a fighter and take on three bosses, with music, health bars and a couple of heals to save for the right moment.",
+    github: "https://github.com/juderozario08/DemonSlayer"
   }
 ];
 

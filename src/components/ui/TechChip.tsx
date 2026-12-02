@@ -3,9 +3,9 @@ import {
   SiCplusplus, SiC, SiGo, SiRust, SiTypescript, SiPython, SiLinux, SiCmake, SiDotnet, SiGin,
   SiNodedotjs, SiPostgresql, SiRedis, SiMongodb, SiReact, SiTailwindcss, SiBootstrap, SiHtml5,
   SiPytorch, SiScikitlearn, SiPandas, SiGit, SiNeovim, SiJavascript, SiNumpy,
-  SiDjango, SiCelery, SiDocker, SiKotlin, SiAndroid, SiApple, SiOpencv,
+  SiDjango, SiCelery, SiDocker, SiKotlin, SiAndroid, SiApple, SiOpencv, SiOpengl, SiRubyonrails, SiGooglecalendar,
 } from 'react-icons/si';
-import { FaJava, FaDatabase } from 'react-icons/fa';
+import { FaJava, FaDatabase, FaWindows } from 'react-icons/fa';
 import { TbBrandCSharp, TbPlugConnected, TbSql } from 'react-icons/tb';
 import { VscAzure } from 'react-icons/vsc';
 
@@ -51,6 +51,10 @@ const ICONS: Record<string, IconType> = {
   Kotlin: SiKotlin,
   Android: SiAndroid,
   OpenCV: SiOpencv,
+  OpenGL: SiOpengl,
+  'Ruby on Rails': SiRubyonrails,
+  'Google Calendar': SiGooglecalendar,
+  Windows: FaWindows,
   macOS: SiApple,
 };
 

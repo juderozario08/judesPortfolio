@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { projects, type Accent } from '../data/resume';
+import { projects, moreProjects, type Accent } from '../data/resume';
 import { Section } from './ui/Section';
 import { TechChip } from './ui/TechChip';
 import { GithubIcon } from './ui/icons';
@@ -69,6 +69,36 @@ const Projects = ({ onOpenBlog }: ProjectsProps) => (
           </article>
         );
       })}
+    </div>
+
+    <h3 className="text-xl font-semibold text-tokyo-fg mt-12 mb-5">More projects</h3>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {moreProjects.map((project) => (
+        <article
+          key={project.id}
+          className="rounded-xl border border-tokyo-border bg-tokyo-card p-6 flex flex-col transition-colors hover:border-tokyo-comment"
+        >
+          <div className="flex items-start justify-between gap-4 mb-2">
+            <h4 className="text-lg font-semibold text-tokyo-fg">{project.title}</h4>
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noreferrer"
+              className="text-tokyo-muted hover:text-tokyo-cyan transition-colors p-1 -m-1 shrink-0"
+              aria-label={`${project.title} source on GitHub`}
+              title="Source on GitHub"
+            >
+              <GithubIcon size={20} />
+            </a>
+          </div>
+          <p className="text-sm text-tokyo-muted leading-relaxed mb-5">{project.description}</p>
+          <div className="flex flex-wrap gap-2 mt-auto">
+            {project.tech.map((tech) => (
+              <TechChip key={tech} name={tech} accent="cyan" />
+            ))}
+          </div>
+        </article>
+      ))}
     </div>
   </Section>
 );
