@@ -149,13 +149,6 @@ export const moreProjects: {
   github: string;
 }[] = [
   {
-    id: "drop-queue",
-    title: "DropQueue",
-    tech: ["Ruby on Rails", "PostgreSQL"],
-    description: "A flash-sale reservation engine I've started building in Rails 8, to stop overselling when lots of people try to buy the same item at once. So far it has the schema and models, plus reserve and checkout services that lock the product's row in PostgreSQL so two buyers can never grab the last unit. Next up are 5-minute holds run by background jobs and live queue updates over WebSockets.",
-    github: "https://github.com/juderozario08/drop_queue"
-  },
-  {
     id: "scheduler",
     title: "Scheduler",
     tech: ["Python", "Tesseract", "Google Calendar"],
