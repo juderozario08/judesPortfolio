@@ -44,7 +44,7 @@ export const experience: {
   {
     title: "Academic Initiatives and Student Support Developer",
     company: "Toronto Metropolitan University",
-    date: "Sep 2026 – Present",
+    date: "Sep 2026 – Dec 2026",
     logo: "/assets/images/logos/tmu.svg",
     tech: ["JavaScript", "React", "Tailwind", "HTML/CSS", "Google Apps Script"],
     bullets: [
