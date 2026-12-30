@@ -137,6 +137,15 @@ export const projects: {
     github: "https://github.com/juderozario08/screen-ink",
     accent: "cyan",
     image: "/assets/images/projects/screen-ink.jpg"
+  },
+  {
+    id: "doorstop",
+    title: "Doorstop",
+    tech: ["Kotlin", "Android", "Jetpack Compose", "Room"],
+    description: "I kept opening the same few apps without thinking, so I built Doorstop, an Android app that puts a gate in front of them. Depending on the rules you pick, the gate makes you wait out a countdown, asks for one of a limited number of passes, or stays shut. By default it only steps in when you're at home. My favourite rule is the one that protects you from yourself: making things stricter applies right away, but loosening them takes 24 hours. I also cared a lot about battery, so Android filters events down to just the apps you chose, and Doorstop sleeps until one of them opens, with no background jobs or wake locks. Everything stays on your phone, and it doesn't even ask for internet permission.",
+    github: "https://github.com/juderozario08/doorstop",
+    accent: "green",
+    image: "/assets/images/projects/doorstop.jpg"
   }
 ];
 
