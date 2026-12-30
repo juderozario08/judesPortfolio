@@ -31,7 +31,7 @@ export const experience: {
   {
     title: "Software Developer, AI Bookkeeping Automation",
     company: "Go Fig (via Riipen Level UP)",
-    date: "Oct 2026 – Present",
+    date: "Oct 2026 – Dec 2026",
     logo: "/assets/images/logos/riipen.svg",
     tech: ["Python", "PyTorch", "ROCm", "TrOCR", "Tesseract", "OpenCV"],
     bullets: [
