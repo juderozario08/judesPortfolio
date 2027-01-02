@@ -72,12 +72,13 @@ export type Accent = "purple" | "cyan" | "green" | "blue";
 
 export const projects: {
   id: string;
-  /** Omit for projects without a write-up; the card links to GitHub instead. */
+  /** Omit for projects without a write-up; the card links to GitHub instead, if there is a link. */
   blogSlug?: string;
   title: string;
   tech: string[];
   description: string;
-  github: string;
+  /** Omit when the repo is private. */
+  github?: string;
   accent: Accent;
   image: string;
 }[] = [
@@ -146,6 +147,14 @@ export const projects: {
     github: "https://github.com/juderozario08/doorstop",
     accent: "green",
     image: "/assets/images/projects/doorstop.jpg"
+  },
+  {
+    id: "drone-delivery",
+    title: "Drone Delivery",
+    tech: ["C++", "raylib", "GLSL", "CMake"],
+    description: "For my computer graphics course, I built a 3D simulator in C++17 and raylib where you fly a six-rotor drone, pick up packages with its gripper and drop them on the right rooftops. I wrote the GLSL shaders for the Phong lighting and for the red laser that sweeps across a package's label, and the textures are all generated in code, right down to the barcodes. The drone is a hierarchy of parts, so the arms, spinning rotors and gripper all follow the body as it tilts and turns. Collisions use the separating axis theorem on rotated boxes, with a binary search to stop right at the point of contact. My favourite part is the auto-grab: packages sit at random angles, and the drone centres itself, turns to line up, descends and closes its jaws on its own. You can even watch its belly camera live on a monitor standing in the world.",
+    accent: "blue",
+    image: "/assets/images/projects/drone-delivery.jpg"
   }
 ];
 

@@ -37,19 +37,21 @@ const Projects = ({ onOpenBlog }: ProjectsProps) => (
             <div className="flex flex-col min-w-0">
               <div className="flex items-start justify-between gap-4 mb-2">
                 <h3 className="text-2xl font-semibold text-tokyo-fg">{project.title}</h3>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={`text-tokyo-muted ${accent.hoverText} transition-colors p-1 -m-1 shrink-0`}
-                  aria-label={`${project.title} source on GitHub`}
-                  title="Source on GitHub"
-                >
-                  <GithubIcon size={22} />
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={`text-tokyo-muted ${accent.hoverText} transition-colors p-1 -m-1 shrink-0`}
+                    aria-label={`${project.title} source on GitHub`}
+                    title="Source on GitHub"
+                  >
+                    <GithubIcon size={22} />
+                  </a>
+                )}
               </div>
               <p className="text-tokyo-muted leading-relaxed mb-5">{project.description}</p>
-              <div className="flex flex-wrap gap-2 mb-5">
+              <div className={`flex flex-wrap gap-2 ${blogSlug || project.github ? 'mb-5' : ''}`}>
                 {project.tech.map((tech) => (
                   <TechChip key={tech} name={tech} accent={project.accent} />
                 ))}
@@ -59,7 +61,7 @@ const Projects = ({ onOpenBlog }: ProjectsProps) => (
                   Read the write-up
                   <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" />
                 </button>
-              ) : (
+              ) : project.github && (
                 <a href={project.github} target="_blank" rel="noreferrer" className={linkClass}>
                   View on GitHub
                   <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" />

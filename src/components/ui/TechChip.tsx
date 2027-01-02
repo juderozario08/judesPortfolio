@@ -3,7 +3,7 @@ import {
   SiCplusplus, SiC, SiGo, SiRust, SiTypescript, SiPython, SiLinux, SiCmake, SiDotnet, SiGin,
   SiNodedotjs, SiPostgresql, SiRedis, SiMongodb, SiReact, SiTailwindcss, SiBootstrap, SiHtml5,
   SiPytorch, SiScikitlearn, SiPandas, SiGit, SiNeovim, SiJavascript, SiNumpy,
-  SiDjango, SiCelery, SiDocker, SiKotlin, SiAndroid, SiApple, SiOpencv, SiOpengl, SiRubyonrails, SiGooglecalendar, SiJetpackcompose,
+  SiDjango, SiCelery, SiDocker, SiKotlin, SiAndroid, SiApple, SiOpencv, SiOpengl, SiRubyonrails, SiGooglecalendar, SiJetpackcompose, SiRaylib,
 } from 'react-icons/si';
 import { FaJava, FaDatabase, FaWindows } from 'react-icons/fa';
 import { TbBrandCSharp, TbPlugConnected, TbSql } from 'react-icons/tb';
@@ -54,6 +54,8 @@ const ICONS: Record<string, IconType> = {
   Room: FaDatabase,
   OpenCV: SiOpencv,
   OpenGL: SiOpengl,
+  GLSL: SiOpengl,
+  raylib: SiRaylib,
   'Ruby on Rails': SiRubyonrails,
   'Google Calendar': SiGooglecalendar,
   Windows: FaWindows,
